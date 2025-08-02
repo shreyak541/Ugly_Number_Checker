@@ -1,0 +1,25 @@
+# Ignore your specific virtual environment
+uncenv/
+
+# Other common virtual environment names
+venv/
+env/
+ENV/
+.venv/
+
+# Bytecode files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
